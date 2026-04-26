@@ -7,9 +7,11 @@ body {
   font-size: 1.6rem;
 }
 
+
 nav {
   display: flex;
   justify-content: space-between;
+  padding: 2rem 30rem;
 }
 
 nav img {
@@ -41,19 +43,19 @@ nav a {
 .fondo {
   background-image: url(../img/banner.png);
   background-position: center;
-  padding: 10rem 10rem;
+  background-size: cover;
   height: 40rem;
-  width: 275rem;
+  padding: 2rem 30rem;
 }
 
 
 /* Letra blanca*/
-.operacion, .diferencial, .card span {
+.operacion, .diferencial, .card span, .EIRP h2 {
   color: #FFAA00;
 }
 
 /* Letra blanca*/
-.fondo h1, .fondo p, .valores h2 {
+.fondo h1, .blanco, .valores h2 {
   color: white;
 }
 
@@ -79,10 +81,18 @@ nav a {
   justify-content: center;
   gap: 10rem;
   margin: 5rem 0;
+  padding: 2rem 30rem;
+  padding-bottom: 5rem;
+}
+
+.descripcion {
+  flex-basis: 50%;
 }
 
 .nosotros img {
   width: 50rem;
+  flex-basis: 50%;
+  border-radius: 2rem;
 }
 
 .amarillo {
@@ -94,7 +104,7 @@ nav a {
   background-color: #003366;
   display: flex;
   flex-direction: column;
-  padding: 2rem 50rem;
+  padding: 2rem 30rem;
   padding-bottom: 5rem;
 }
 
@@ -108,4 +118,151 @@ nav a {
   background-color: white;
   border-radius: 1rem;
   padding: 2rem;
+  flex-basis: 33.3%;
+}
+
+.card-servicio {
+  border-radius: 1rem;
+  padding: 2rem;
+  flex-basis: 33.3%;
+  border: solid 1px #D9D9D9;
+}
+
+.servicio {
+  gap: 10rem;
+  padding: 2rem 30rem;
+  padding-bottom: 5rem;
+}
+
+.cobertura {
+  display: flex;
+  padding: 4rem 30rem;
+  padding-bottom: 5rem;
+  background-color: #D9D9D9;
+  gap: 3rem;
+}
+
+.cobertura-seguridad {
+  flex-basis: 50%;
+}
+
+.cobertura-seguridad ul {
+  list-style-type: "✔"
+}
+
+.cobertura-seguridad li {
+  padding-left: .5rem;
+}
+
+.zona-de-atencion {
+  flex-basis: 50%;
+  background-color: white;
+  border-radius: 1rem;
+  padding: 2rem;
+}
+
+.zona-de-atencion span {
+  background-color: #003366;
+  color: white;
+  padding: 1rem;
+  border-radius: 1.5rem;
+  margin-left: .2rem;
+
+}
+
+.sede {
+  display: flex;
+  gap: 1rem;
+}
+
+.contacto {
+  display: flex;
+  padding: 2rem 30rem;
+  padding-bottom: 5rem;
+  gap: 10rem;
+  flex-basis: 50%;
+}
+
+.dato-contacto {
+  background-color: #D9D9D9;
+  padding: 2rem;
+  border-radius: 1rem;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  padding: 2rem;
+  border: solid 1px #D9D9D9;
+  border-radius: 1rem;
+  flex-basis: 50%;
+}
+
+footer {
+  background-color: #003366;
+  color: white;
+}
+
+.datos {
+  display: flex;
+  flex-direction: column;
+  gap: .5rem;
+}
+
+input {
+  padding: .8rem;
+  border-radius: 1rem;
+  margin-bottom: 1rem;
+  border: solid 1px #D9D9D9;
+}
+
+.elemento {
+  display: flex;
+  justify-content: space-around;
+  gap: 10rem;
+  padding: 2rem 30rem;
+}
+
+.enlace a {
+  color: white;
+  text-decoration: none;
+}
+
+.enlace {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+button {
+  background-color: #FFAA00;
+  padding: 1rem;
+  border-radius: 3rem;
+  color: #003366;
+  text-decoration: none;
+  font-weight: bold;
+  border-style: none;
+}
+
+textarea {
+  border-radius: 1rem;
+  margin-bottom: 1rem;
+  border: solid 1px #D9D9D9;
+  padding: 1rem;
+}
+
+.simbolo {
+  background-color: #A3D9A5;
+  padding: 1.5rem;
+  border-radius: 1rem;
+  display: flex;
+  justify-content: flex-start;
+  width: 1.5rem;
+}
+
+.linea {
+  border-top: solid 2px;
+  padding-top: 3rem;
+  padding: 2rem 32rem;
+  text-align: center;
 }
